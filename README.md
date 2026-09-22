@@ -6,7 +6,7 @@ Python developer focused on backend systems, data collection and automation. Kyi
 
 | Project | What it does | Stack |
 |---|---|---|
-| [sausageos](https://github.com/patseluk-lang/sausageos) | Production ERP: versioned recipes, append-only stock ledger, FEFO, costing from the lots actually consumed, batch recall | Django, DRF, PostgreSQL, Celery, Docker |
+| [sausageos](https://github.com/patseluk-lang/sausageos) | Manufacturing ERP: versioned recipes, append-only stock ledger, FEFO, costing from the lots actually consumed, batch recall | Django, DRF, PostgreSQL, Celery, Docker |
 | [odoo-meat-production](https://github.com/patseluk-lang/odoo-meat-production) | Odoo 19 Community module: versioned technological cards (BOMs), process control, actual yield and cost, lot traceability, PDF batch passport | Odoo 19, Python, PostgreSQL, Docker |
 | [orders-inventory-api](https://github.com/patseluk-lang/orders-inventory-api) | REST API where SQL is the logic: atomic order confirmation with row locks, no overselling under concurrency | Flask, PostgreSQL, raw SQL, pytest |
 | [meat-production-sql-analytics](https://github.com/patseluk-lang/meat-production-sql-analytics) | Pure-SQL analytics warehouse: star schema, ABC/XYZ, margin, write-offs, RFM, EXPLAIN ANALYZE | PostgreSQL 16, SQL |
